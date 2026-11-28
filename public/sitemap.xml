@@ -51,6 +51,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/interact/miss-mist1/</loc>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/interact/nihon-soldier4/</loc>
     <lastmod>2026-11-28T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>

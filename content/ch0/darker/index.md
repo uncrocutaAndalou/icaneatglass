@@ -1,7 +1,7 @@
 ---
 title: "主线 0 - 情人达克"
 date: 2026-11-26
-slug: "lover-darker"
+slug: "lover-duck"
 categories: "主线"
 authors:
     - "情人达克"

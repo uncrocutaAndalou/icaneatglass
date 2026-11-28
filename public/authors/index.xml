@@ -20,6 +20,16 @@
     </item>
     
     <item>
+      <title>薄雾小姐</title>
+      <link>http://localhost:1313/authors/%E8%96%84%E9%9B%BE%E5%B0%8F%E5%A7%90/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/%E8%96%84%E9%9B%BE%E5%B0%8F%E5%A7%90/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>惨剧新郎</title>
       <link>http://localhost:1313/authors/%E6%83%A8%E5%89%A7%E6%96%B0%E9%83%8E/</link>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
@@ -85,16 +95,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/%E6%91%86%E6%B8%A1%E4%BA%BA/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>薄雾小姐</title>
-      <link>http://localhost:1313/authors/%E8%96%84%E9%9B%BE%E5%B0%8F%E5%A7%90/</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/%E8%96%84%E9%9B%BE%E5%B0%8F%E5%A7%90/</guid>
       <description></description>
       
     </item>

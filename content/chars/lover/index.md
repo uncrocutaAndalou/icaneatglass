@@ -1,7 +1,7 @@
 ---
 title: "企卡 - 情人达克"
 date: 2026-11-26
-slug: "lover-darker"
+slug: "lover-duck"
 categories: "企卡"
 tags: []
 authors:
