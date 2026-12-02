@@ -5,7 +5,7 @@ slug: "yesterday-morningstar"
 categories: "企卡"
 tags: []
 authors:
-    - "昨日晨星"
+    - "yesterday-morningstar"
 ---
 
 <div class="view-box" view-image style="--cols:2">

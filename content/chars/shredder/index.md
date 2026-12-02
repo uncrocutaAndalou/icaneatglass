@@ -5,7 +5,7 @@ slug: "the-shredder"
 categories: "企卡"
 tags: []
 authors:
-    - "碎纸机女工"
+    - "the-shredder"
 ---
 
 <div class="view-box" view-image style="--cols:2">

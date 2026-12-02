@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "singerl"
 categories: "主线"
 authors:
-    - "乐手L"
+    - "singerl"
 ---
 
 我不会写诗

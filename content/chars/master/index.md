@@ -5,7 +5,7 @@ slug: "the-tengger"
 categories: "企卡"
 tags: []
 authors:
-    - "少爷"
+    - "the-tengger"
 ---
 
 <div class="view-box" view-image style="--cols:2">

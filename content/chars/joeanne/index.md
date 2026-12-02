@@ -5,7 +5,7 @@ slug: "joeanne"
 categories: "企卡"
 tags: []
 authors:
-    - "乔安妮"
+    - "joeanne"
 ---
 
 <div class="view-box" view-image style="--cols:2">

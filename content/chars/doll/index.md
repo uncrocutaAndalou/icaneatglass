@@ -5,7 +5,7 @@ slug: "candlelight-doll"
 categories: "企卡"
 tags: []
 authors:
-    - "烛光人偶"
+    - "candlelight-doll"
 ---
 
 <div class="view-box" view-image style="--cols:2">

@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "quietus-counselor"
 categories: "主线"
 authors:
-    - "息事顾问"
+    - "quietus-counselor"
 ---
 
 <div class="view-box" view-image style="--cols:2">

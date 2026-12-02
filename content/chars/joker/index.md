@@ -5,7 +5,7 @@ slug: "joker"
 categories: "企卡"
 tags: []
 authors:
-    - "小丑"
+    - "joker"
 ---
 
 <div class="view-box" view-image style="--cols:2">

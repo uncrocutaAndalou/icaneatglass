@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "yesterday-morningstar"
 categories: "主线"
 authors:
-    - "昨日晨星"
+    - "yesterday-morningstar"
 ---
 
 鹿死谁手反正汝先亡。

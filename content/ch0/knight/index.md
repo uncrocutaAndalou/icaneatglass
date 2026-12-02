@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "justice-knight"
 categories: "主线"
 authors:
-    - "公正骑士"
+    - "justice-knight"
 ---
 
 这很不经典因为

@@ -5,7 +5,7 @@ slug: "runaway-tinsoldier"
 categories: "企卡"
 tags: []
 authors:
-    - "逃亡锡兵"
+    - "runaway-tinsoldier"
 ---
 
 <div class="view-box" view-image style="--cols:2">

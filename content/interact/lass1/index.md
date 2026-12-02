@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "little-lass1"
 categories: "互动"
 authors:
-    - "小姑娘"
+    - "little-lass"
 ---
 
 我画的：

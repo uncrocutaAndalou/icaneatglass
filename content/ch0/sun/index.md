@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "sun-sword"
 categories: "主线"
 authors:
-    - "烈阳and宝剑王牌"
+    - "sun-sword"
 ---
 
 写了但现在才发现忘传

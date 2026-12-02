@@ -5,7 +5,7 @@ slug: "past-childstar"
 categories: "企卡"
 tags: []
 authors:
-    - "往日童星"
+    - "past-childstar"
 ---
 
 <div class="view-box" view-image style="--cols:2">

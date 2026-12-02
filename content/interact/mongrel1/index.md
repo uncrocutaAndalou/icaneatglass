@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "mr-mongrel1"
 categories: "互动"
 authors:
-    - "杂种先生"
+    - "mr-mongrel"
 ---
 
 并非互动，纯角色独白。

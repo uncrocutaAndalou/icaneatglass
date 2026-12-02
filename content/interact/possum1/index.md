@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "possum-player1"
 categories: "互动"
 authors:
-    - "负鼠选手"
+    - "possum-player"
 ---
 
 互动一下小能能@愤怒小熊 其实大部分都是负鼠的胡思乱想和碎碎念！

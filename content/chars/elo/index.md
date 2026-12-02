@@ -5,7 +5,7 @@ slug: "elo"
 categories: "企卡"
 tags: []
 authors:
-    - "Elo"
+    - "elo"
 ---
 
 <div class="view-box" view-image style="--cols:2">

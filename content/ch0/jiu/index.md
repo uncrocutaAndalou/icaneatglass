@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "turtle-dove"
 categories: "主线"
 authors:
-    - "鸠先生"
+    - "turtle-dove"
 ---
 
 你好，你好，你好

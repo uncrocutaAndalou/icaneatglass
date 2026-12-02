@@ -5,7 +5,7 @@ slug: "sunflower"
 categories: "企卡"
 tags: []
 authors:
-    - "向日葵"
+    - "sunflower"
 ---
 
 <div class="view-box" view-image style="--cols:2">

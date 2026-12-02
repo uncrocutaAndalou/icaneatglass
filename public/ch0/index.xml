@@ -7,7 +7,27 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/ch0/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/ch0/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>主线 0 - 愤怒小熊</title>
+      <link>http://localhost:1313/ch0/angry-bear/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch0/angry-bear/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 0 - 肉兔</title>
+      <link>http://localhost:1313/ch0/rabbit/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch0/rabbit/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>主线 0 - “好孩子”</title>
@@ -271,10 +291,10 @@
     
     <item>
       <title>主线 0 - 情人达克</title>
-      <link>http://localhost:1313/ch0/lover-darker/</link>
+      <link>http://localhost:1313/ch0/lover-duck/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/ch0/lover-darker/</guid>
+      <guid>http://localhost:1313/ch0/lover-duck/</guid>
       <description></description>
       
     </item>

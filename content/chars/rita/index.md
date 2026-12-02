@@ -5,7 +5,7 @@ slug: "rita"
 categories: "企卡"
 tags: []
 authors:
-    - "丽塔"
+    - "rita"
 ---
 
 <div class="view-box" view-image style="--cols:2">

@@ -5,7 +5,7 @@ slug: "idiot"
 categories: "企卡"
 tags: []
 authors:
-    - "蠢货"
+    - "idiot"
 ---
 
 <div class="view-box" view-image style="--cols:2">

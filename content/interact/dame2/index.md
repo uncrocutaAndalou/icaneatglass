@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "suffer-dame2"
 categories: "互动"
 authors:
-    - "苦行女爵"
+    - "suffer-dame"
 ---
 
 小姑娘能是什么坏人呢（嚼嚼）

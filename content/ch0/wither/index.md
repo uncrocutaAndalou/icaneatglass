@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "wither"
 categories: "主线"
 authors:
-    - "枯萎颂"
+    - "wither-song"
 ---
 
 <div class="view-box" view-image style="--cols:2">

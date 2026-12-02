@@ -5,7 +5,7 @@ slug: "lal"
 categories: "企卡"
 tags: []
 authors:
-    - "红宝石"
+    - "lal"
 ---
 
 <div class="view-box" view-image style="--cols:2">

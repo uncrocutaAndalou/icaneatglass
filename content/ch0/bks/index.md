@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "bacchus"
 categories: "主线"
 authors:
-    - "巴克斯"
+    - "bacchus"
 ---
 
 <div class="view-box" view-image style="--cols:2">

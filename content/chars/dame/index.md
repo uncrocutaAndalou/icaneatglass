@@ -5,7 +5,7 @@ slug: "suffer-dame"
 categories: "企卡"
 tags: []
 authors:
-    - "苦行女爵"
+    - "suffer-dame"
 ---
 
 <div class="view-box" view-image style="--cols:2">

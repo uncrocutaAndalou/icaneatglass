@@ -5,7 +5,7 @@ slug: "bacchus"
 categories: "企卡"
 tags: []
 authors:
-    - "巴克斯"
+    - "bacchus"
 ---
 
 <div class="view-box" view-image style="--cols:2">

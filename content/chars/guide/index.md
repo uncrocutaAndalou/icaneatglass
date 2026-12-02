@@ -5,7 +5,7 @@ slug: "self-abuse-guide"
 categories: "企卡"
 tags: []
 authors:
-    - "自虐先导"
+    - "self-abuse-guide"
 ---
 
 <div class="view-box" view-image style="--cols:2">

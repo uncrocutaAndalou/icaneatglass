@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "the-shredder"
 categories: "主线"
 authors:
-    - "碎纸机女工"
+    - "the-shredder"
 ---
 
 ……我只是希望这能算得上是一个故事。

@@ -5,7 +5,7 @@ slug: "male-chauvinist"
 categories: "企卡"
 tags: []
 authors:
-    - "大男孩"
+    - "male-chauvinist"
 ---
 
 <div class="view-box" view-image style="--cols:2">

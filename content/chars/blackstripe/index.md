@@ -5,7 +5,7 @@ slug: "mr-black-stripes"
 categories: "企卡"
 tags: []
 authors:
-    - "黑條紋先生"
+    - "mr-black-stripes"
 ---
 
 <div class="view-box" view-image style="--cols:1">

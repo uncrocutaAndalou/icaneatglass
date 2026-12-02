@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "helmsman-in-desert"
 categories: "主线"
 authors:
-    - "沙漠舵手"
+    - "helmsman-in-desert"
 ---
 
 这是什么

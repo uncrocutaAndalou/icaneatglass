@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "le-passeur"
 categories: "主线"
 authors:
-    - "摆渡人"
+    - "le-passeur"
 ---
 
 <div class="view-box" view-image style="--cols:2">

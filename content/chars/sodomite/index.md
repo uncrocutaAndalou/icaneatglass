@@ -5,7 +5,7 @@ slug: "sodomite"
 categories: "企卡"
 tags: []
 authors:
-    - "索多玛人"
+    - "sodomite"
 ---
 
 <div class="view-box" view-image style="--cols:2">

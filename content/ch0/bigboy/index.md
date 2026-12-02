@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "male-chauvinist"
 categories: "主线"
 authors:
-    - "大男孩"
+    - "male-chauvinist"
 ---
 
 不会写✍诗

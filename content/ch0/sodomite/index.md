@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "sodomite"
 categories: "主线"
 authors:
-    - "索多玛人"
+    - "sodomite"
 ---
 
 写诗

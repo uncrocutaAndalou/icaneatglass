@@ -4,7 +4,7 @@ date: 2026-11-28
 slug: "miss-love4"
 categories: "互动"
 authors:
-    - "爱神小姐"
+    - "miss-love"
 ---
 
 @笔者 爱神小姐遇到了一位已经成名的作家

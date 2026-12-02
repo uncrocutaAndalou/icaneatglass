@@ -5,7 +5,7 @@ slug: "millionaire-buddha-the-votary"
 categories: "企卡"
 tags: []
 authors:
-    - "百万佛主and稚儿"
+    - "millionaire-buddha-the-votary"
 ---
 
 <div class="view-box" view-image style="--cols:2">

@@ -43,6 +43,12 @@
     weight = 30
 
 [[main]]
+    name = "Chapter 2"
+    parent = "主线"
+    pageRef = "ch2"
+    weight = 40
+
+[[main]]
     name = "互动"
     pageRef = "interact"
     weight = 30

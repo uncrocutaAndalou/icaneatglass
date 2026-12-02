@@ -1,3 +1,8 @@
+/authors_backup
+authors_mapping.csv
+generate_authors.py
+update_article_authors.py
+
 # Generated files by hugo
 /public/
 /resources/_gen/

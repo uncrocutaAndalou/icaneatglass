@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "lal"
 categories: "主线"
 authors:
-    - "红宝石"
+    - "lal"
 ---
 
 “求知吧，哪怕远在中国。”

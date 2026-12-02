@@ -5,7 +5,7 @@ slug: "algernon"
 categories: "企卡"
 tags: []
 authors:
-    - "阿尔吉侬"
+    - "algernon"
 ---
 
 <div class="view-box" view-image style="--cols:2">

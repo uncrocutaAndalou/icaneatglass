@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "good-boy"
 categories: "主线"
 authors:
-    - "好孩子"
+    - "good-boy"
 ---
 
 全文约 1w3，兑现我的承诺。我要讲个故事给在座的某位。

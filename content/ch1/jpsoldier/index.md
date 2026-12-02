@@ -4,7 +4,7 @@ date: 2026-11-28
 slug: "nihon-soldier"
 categories: "主线"
 authors:
-    - "东瀛兵人"
+    - "nihon-soldier"
 ---
 
 （莫名其妙四处扫射一堆垃圾话然后离开）

@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "nihon-soldier3"
 categories: "互动"
 authors:
-    - "东瀛兵人"
+    - "nihon-soldier"
 ---
 
 写了对负鼠选手的印象 兵人依旧简单表示

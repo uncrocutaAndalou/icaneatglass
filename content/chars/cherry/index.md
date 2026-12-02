@@ -5,7 +5,7 @@ slug: "flora-cherry"
 categories: "企卡"
 tags: []
 authors:
-    - "芙洛拉andCherry"
+    - "flora-cherry"
 ---
 
 <div class="view-box" view-image style="--cols:1">

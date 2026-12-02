@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "vaginal-suffering-monk"
 categories: "主线"
 authors:
-    - "阴道苦修士"
+    - "vaginal-suffering-monk"
 ---
 
 纯恶俗不含一点文学性

@@ -5,7 +5,7 @@ slug: "under-the-silk"
 categories: "企卡"
 tags: []
 authors:
-    - "绸缎之下"
+    - "under-the-silk"
 ---
 
 <div class="view-box" view-image style="--cols:2">

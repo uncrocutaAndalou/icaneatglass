@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "miss-mandible"
 categories: "主线"
 authors:
-    - "下颌小姐"
+    - "miss-mandible"
 ---
 
 一场失败的手术模拟

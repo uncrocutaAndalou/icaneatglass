@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "good-boy1"
 categories: "互动"
 authors:
-    - "好孩子"
+    - "good-boy"
 ---
 
 但是我真要把这些放出来了，我使用对小姑娘的全部大眼萌理解来出击。

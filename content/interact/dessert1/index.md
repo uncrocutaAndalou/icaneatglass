@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "helmsman-in-desert1"
 categories: "互动"
 authors:
-    - "沙漠舵手"
+    - "helmsman-in-desert"
 ---
 
 我可以放吗？打不出主线的权衡之计，这是舵手近照

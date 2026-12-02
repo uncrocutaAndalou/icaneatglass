@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "sister-d"
 categories: "主线"
 authors:
-    - "D姊妹"
+    - "sister-d"
 ---
 
 Condom 有罪啊！

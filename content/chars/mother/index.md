@@ -5,7 +5,7 @@ slug: "birth-mother"
 categories: "企卡"
 tags: []
 authors:
-    - "生母"
+    - "birth-mother"
 ---
 
 <div class="view-box" view-image style="--cols:2">

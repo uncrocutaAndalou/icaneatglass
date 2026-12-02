@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "writer"
 categories: "主线"
 authors:
-    - "一位作家"
+    - "writer"
 ---
 
 “一滴成分相同的盐水不能称为眼泪”

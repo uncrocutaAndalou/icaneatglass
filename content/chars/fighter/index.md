@@ -5,7 +5,7 @@ slug: "hunger-fighter"
 categories: "企卡"
 tags: []
 authors:
-    - "饥饿斗士"
+    - "hunger-fighter"
 ---
 
 <div class="view-box" view-image style="--cols:2">

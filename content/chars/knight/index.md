@@ -5,7 +5,7 @@ slug: "justice-knight"
 categories: "企卡"
 tags: []
 authors:
-    - "公正骑士"
+    - "justice-knight"
 ---
 
 <div class="view-box" view-image style="--cols:2">

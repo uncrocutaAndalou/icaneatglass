@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "algernon"
 categories: "主线"
 authors:
-    - "阿尔吉侬"
+    - "algernon"
 ---
 
 可是我并没有写过诗，幸好这里有一面镜子

@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "miss-mist"
 categories: "主线"
 authors:
-    - "薄雾小姐"
+    - "miss-mist"
 ---
 
 <div class="view-box" view-image style="--cols:2">

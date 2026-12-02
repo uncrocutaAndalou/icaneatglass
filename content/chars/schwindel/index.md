@@ -5,7 +5,7 @@ slug: "schwindel"
 categories: "企卡"
 tags: []
 authors:
-    - "诗温德"
+    - "schwindel"
 ---
 
 <div class="view-box" view-image style="--cols:2">

@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <atom:link href="http://localhost:1313/game/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/game/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>游戏 - Q</title>
+      <link>http://localhost:1313/game/q1/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/game/q1/</guid>
+      <description></description>
+      
+    </item>
     
   </channel>
 </rss>

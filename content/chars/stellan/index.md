@@ -5,7 +5,7 @@ slug: "stellan"
 categories: "企卡"
 tags: []
 authors:
-    - "Stellan"
+    - "stellan"
 ---
 
 <div class="view-box" view-image style="--cols:2">

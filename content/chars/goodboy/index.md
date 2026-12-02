@@ -5,7 +5,7 @@ slug: "good-boy"
 categories: "企卡"
 tags: []
 authors:
-    - "好孩子"
+    - "good-boy"
 ---
 
 <div class="view-box" view-image style="--cols:2">

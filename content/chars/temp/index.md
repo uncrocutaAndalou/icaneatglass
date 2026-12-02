@@ -5,7 +5,7 @@ slug: "the-temp"
 categories: "企卡"
 tags: []
 authors:
-    - "临时工"
+    - "the-temp"
 ---
 
 <div class="view-box" view-image style="--cols:2">

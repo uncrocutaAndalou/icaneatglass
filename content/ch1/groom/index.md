@@ -4,7 +4,7 @@ date: 2026-11-28
 slug: "tragedys-groom"
 categories: "主线"
 authors:
-    - "惨剧新郎"
+    - "tragedys-groom"
 ---
 
 因为内容关联性比较强，直接把主线 0 放开篇了

@@ -5,7 +5,7 @@ slug: "ashtray"
 categories: "企卡"
 tags: []
 authors:
-    - "烟灰缸"
+    - "ashtray"
 ---
 
 <div class="view-box" view-image style="--cols:2">

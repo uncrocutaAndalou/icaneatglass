@@ -5,7 +5,7 @@ slug: "rabbit"
 categories: "企卡"
 tags: []
 authors:
-    - "肉兔"
+    - "rabbit"
 ---
 
 <div class="view-box" view-image style="--cols:2">

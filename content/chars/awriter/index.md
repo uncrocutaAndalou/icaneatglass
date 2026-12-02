@@ -5,7 +5,7 @@ slug: "writer"
 categories: "企卡"
 tags: []
 authors:
-    - "一位作家"
+    - "writer"
 ---
 
 <div class="view-box" view-image style="--cols:2">

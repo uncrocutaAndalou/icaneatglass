@@ -5,7 +5,7 @@ slug: "miss-mandible"
 categories: "企卡"
 tags: []
 authors:
-    - "下颌小姐"
+    - "miss-mandible"
 ---
 
 <div class="view-box" view-image style="--cols:2">

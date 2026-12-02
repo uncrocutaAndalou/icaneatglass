@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "romeo-juliet"
 categories: "主线"
 authors:
-    - "罗密欧and朱丽叶"
+    - "romeo-juliet"
 ---
 
 <div class="view-box" view-image style="--cols:2">

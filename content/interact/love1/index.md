@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "miss-love1"
 categories: "互动"
 authors:
-    - "爱神小姐"
+    - "miss-love"
 ---
 
 按照大家的身高做了表格，颜色选自文中提到的或者企卡的颜色

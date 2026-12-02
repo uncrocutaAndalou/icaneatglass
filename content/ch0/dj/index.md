@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "mx-kol"
 categories: "主线"
 authors:
-    - "遗忘电台"
+    - "mx-kol"
 ---
 
 其实诗真的是我的舒适区☝️️

@@ -5,7 +5,7 @@ slug: "starseeking"
 categories: "企卡"
 tags: []
 authors:
-    - "巡星"
+    - "starseeking"
 ---
 
 <div class="view-box" view-image style="--cols:2">

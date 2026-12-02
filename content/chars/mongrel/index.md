@@ -5,7 +5,7 @@ slug: "mr-mongrel"
 categories: "企卡"
 tags: []
 authors:
-    - "杂种先生"
+    - "mr-mongrel"
 ---
 
 <div class="view-box" view-image style="--cols:2">

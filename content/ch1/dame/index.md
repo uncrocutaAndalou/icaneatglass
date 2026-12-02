@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "suffer-dame"
 categories: "主线"
 authors:
-    - "苦行女爵"
+    - "suffer-dame"
 ---
 
 （女爵说了一些豪情万丈的话并觉得自己说的很有棒）

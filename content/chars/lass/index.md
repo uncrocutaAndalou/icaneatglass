@@ -5,7 +5,7 @@ slug: "little-lass"
 categories: "企卡"
 tags: []
 authors:
-    - "小姑娘"
+    - "little-lass"
 ---
 
 <div class="view-box" view-image style="--cols:2">

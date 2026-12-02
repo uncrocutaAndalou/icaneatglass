@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "sister-d1"
 categories: "互动"
 authors:
-    - "D姊妹"
+    - "sister-d"
 ---
 
 <div class="view-box" view-image style="--cols:2">

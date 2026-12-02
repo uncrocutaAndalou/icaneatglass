@@ -5,7 +5,7 @@ slug: "ghost"
 categories: "企卡"
 tags: []
 authors:
-    - "鬼魂"
+    - "ghost"
 ---
 
 <div class="view-box" view-image style="--cols:2">

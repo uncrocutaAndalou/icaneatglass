@@ -5,7 +5,7 @@ slug: "angry-bear"
 categories: "企卡"
 tags: []
 authors:
-    - "愤怒小熊"
+    - "angry-bear"
 ---
 
 <div class="view-box" view-image style="--cols:1">

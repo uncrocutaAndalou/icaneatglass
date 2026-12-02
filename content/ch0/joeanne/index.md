@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "joeanne"
 categories: "主线"
 authors:
-    - "乔安妮"
+    - "joeanne"
 ---
 
 <div class="view-box" view-image style="--cols:2">

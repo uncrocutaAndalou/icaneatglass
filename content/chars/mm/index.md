@@ -5,7 +5,7 @@ slug: "mark-mckenna"
 categories: "企卡"
 tags: []
 authors:
-    - "MandM"
+    - "mark-mckenna"
 ---
 
 <div class="view-box" view-image style="--cols:2">

@@ -5,7 +5,7 @@ slug: "may-way"
 categories: "企卡"
 tags: []
 authors:
-    - "MAYWAY"
+    - "may-way"
 ---
 
 <div class="view-box" view-image style="--cols:2">

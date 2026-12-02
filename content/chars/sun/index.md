@@ -5,7 +5,7 @@ slug: "sun-sword"
 categories: "企卡"
 tags: []
 authors:
-    - "烈阳and宝剑王牌"
+    - "sun-sword"
 ---
 
 <div class="view-box" view-image style="--cols:1">

@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "the-shredder"
 categories: "主线"
 authors:
-    - "碎纸机女工"
+    - "the-shredder"
 ---
 
 ✍🏻✍🏻✍🏻

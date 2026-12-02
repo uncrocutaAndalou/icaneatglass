@@ -5,7 +5,7 @@ slug: "wither-song"
 categories: "企卡"
 tags: []
 authors:
-    - "枯萎颂"
+    - "wither-song"
 ---
 
 <div class="view-box" view-image style="--cols:2">

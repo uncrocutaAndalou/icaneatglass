@@ -17,7 +17,7 @@ enableStructuredBreadcrumbs = false
 
 replyByEmail = false
 
-mainSections = ["ch0", "ch1", "ch1.5", "interact"]
+mainSections = ["ch0", "ch1", "ch1.5", "ch2", "interact"]
 # robots = ""
 
 disableImageOptimization = false

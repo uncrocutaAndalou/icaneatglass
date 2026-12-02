@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "miss-pigfeed"
 categories: "主线"
 authors:
-    - "猪饲料小姐"
+    - "miss-pigfeed"
 ---
 
 你是食物，我也是食物，生命就是不停地进食。

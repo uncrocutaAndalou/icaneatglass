@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "male-chauvinist1"
 categories: "互动"
 authors:
-    - "大男孩"
+    - "male-chauvinist"
 ---
 
 互动互动@巴克斯 用这个背景只为和打卡纸区别开）

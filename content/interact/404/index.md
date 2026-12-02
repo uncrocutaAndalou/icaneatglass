@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "404"
 categories: "互动"
 authors:
-    - "讶异信差"
+    - "404"
 ---
 
 <div class="view-box" view-image style="--cols:3">

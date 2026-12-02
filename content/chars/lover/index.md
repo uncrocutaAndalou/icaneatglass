@@ -5,7 +5,7 @@ slug: "lover-duck"
 categories: "企卡"
 tags: []
 authors:
-    - "情人达克"
+    - "lover-duck"
 ---
 
 <div class="view-box" view-image style="--cols:2">

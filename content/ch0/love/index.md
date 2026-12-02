@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "miss-love"
 categories: "主线"
 authors:
-    - "爱神小姐"
+    - "miss-love"
 ---
 
 《爱↵》

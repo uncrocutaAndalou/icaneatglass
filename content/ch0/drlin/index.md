@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "dr-masoch"
 categories: "主线"
 authors:
-    - "马索克博士"
+    - "dr-masoch"
 ---
 
 纳尼我也要写吗。

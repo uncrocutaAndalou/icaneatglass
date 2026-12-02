@@ -5,7 +5,7 @@ slug: "dr-masoch"
 categories: "企卡"
 tags: []
 authors:
-    - "马索克博士"
+    - "dr-masoch"
 ---
 
 <div class="view-box" view-image style="--cols:2">

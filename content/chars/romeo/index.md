@@ -5,7 +5,7 @@ slug: "romeo-juliet"
 categories: "企卡"
 tags: []
 authors:
-    - "罗密欧and朱丽叶"
+    - "romeo-juliet"
 ---
 
 <div class="view-box" view-image style="--cols:2">

@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "schwindel1"
 categories: "互动"
 authors:
-    - "诗温德"
+    - "schwindel"
 ---
 
 根据自己的模板修改了一下然后制作了全员初印象的表格网站（大概）非常简陋 x

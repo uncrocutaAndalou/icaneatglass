@@ -5,7 +5,7 @@ slug: "omg"
 categories: "企卡"
 tags: []
 authors:
-    - "简直要了我的命"
+    - "omg"
 ---
 
 <div class="view-box" view-image style="--cols:2">

@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "suffer-dame3"
 categories: "互动"
 authors:
-    - "苦行女爵"
+    - "suffer-dame"
 ---
 
 @愤怒小熊 是一点妙妙小故事呀

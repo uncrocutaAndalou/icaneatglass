@@ -5,7 +5,7 @@ slug: "q"
 categories: "企卡"
 tags: []
 authors:
-    - "Q"
+    - "q"
 ---
 
 <div class="view-box" view-image style="--cols:2">

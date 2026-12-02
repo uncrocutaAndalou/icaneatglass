@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "lover-duck"
 categories: "主线"
 authors:
-    - "情人达克"
+    - "lover-duck"
 ---
 
 一些

@@ -5,7 +5,7 @@ slug: "general-clean-plate"
 categories: "企卡"
 tags: []
 authors:
-    - "净盘将军"
+    - "general-clean-plate"
 ---
 
 <div class="view-box" view-image style="--cols:2">

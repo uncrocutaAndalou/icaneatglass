@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "candlelight-doll1"
 categories: "互动"
 authors:
-    - "烛光人偶"
+    - "candlelight-doll"
 ---
 
 试试来个角色印象！虽然没有排版可言

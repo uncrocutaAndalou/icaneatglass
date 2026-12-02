@@ -5,7 +5,7 @@ slug: "helmsman-in-desert"
 categories: "企卡"
 tags: []
 authors:
-    - "沙漠舵手"
+    - "helmsman-in-desert"
 ---
 
 <div class="view-box" view-image style="--cols:2">

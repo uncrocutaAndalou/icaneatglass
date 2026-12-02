@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "suffer-dame"
 categories: "主线"
 authors:
-    - "苦行女爵"
+    - "suffer-dame"
 ---
 
 总之努力地写了……完全不会写诗之人

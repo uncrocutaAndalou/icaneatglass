@@ -5,7 +5,7 @@ slug: "miss-love"
 categories: "企卡"
 tags: []
 authors:
-    - "爱神小姐"
+    - "miss-love"
 ---
 
 <div class="view-box" view-image style="--cols:2">

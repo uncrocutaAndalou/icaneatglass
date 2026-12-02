@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "general-clean-plate1"
 categories: "互动"
 authors:
-    - "净盘将军"
+    - "general-clean-plate"
 ---
 
 欧坤呀看到加料的店员也是直接来报答了，看我极速还 py@东瀛兵人

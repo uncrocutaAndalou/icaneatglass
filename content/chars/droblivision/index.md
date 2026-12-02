@@ -5,7 +5,7 @@ slug: "dr-oblivion"
 categories: "企卡"
 tags: []
 authors:
-    - "忘却医生"
+    - "dr-oblivion"
 ---
 
 <div class="view-box" view-image style="--cols:2">

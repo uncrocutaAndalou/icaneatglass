@@ -5,7 +5,7 @@ slug: "word-worker"
 categories: "企卡"
 tags: []
 authors:
-    - "字工"
+    - "word-worker"
 ---
 
 <div class="view-box" view-image style="--cols:2">

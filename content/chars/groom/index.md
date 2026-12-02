@@ -5,7 +5,7 @@ slug: "tragedys-groom"
 categories: "企卡"
 tags: []
 authors:
-    - "惨剧新郎"
+    - "tragedys-groom"
 ---
 
 <div class="view-box" view-image style="--cols:2">

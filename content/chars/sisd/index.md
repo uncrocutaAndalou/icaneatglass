@@ -5,7 +5,7 @@ slug: "sister-d"
 categories: "企卡"
 tags: []
 authors:
-    - "D姊妹"
+    - "sister-d"
 ---
 
 <div class="view-box" view-image style="--cols:2">

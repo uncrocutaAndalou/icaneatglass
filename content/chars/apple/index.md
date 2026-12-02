@@ -5,7 +5,7 @@ slug: "apple"
 categories: "企卡"
 tags: []
 authors:
-    - "李苹"
+    - "apple"
 ---
 
 <div class="view-box" view-image style="--cols:2">

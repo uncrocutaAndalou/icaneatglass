@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "miss-unicorn1"
 categories: "互动"
 authors:
-    - "独角兽小姐"
+    - "miss-unicorn"
 ---
 
 写了和@杂■先生 的互动，是送独角兽折纸的小片段，这么温馨的一篇居然还要反转上传，，，

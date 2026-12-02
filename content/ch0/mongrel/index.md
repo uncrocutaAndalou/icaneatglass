@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "mr-mongrel"
 categories: "主线"
 authors:
-    - "杂种先生"
+    - "mr-mongrel"
 ---
 
 写诗

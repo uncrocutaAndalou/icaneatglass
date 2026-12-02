@@ -5,7 +5,7 @@ slug: "no3-champion"
 categories: "企卡"
 tags: []
 authors:
-    - "三号冠军"
+    - "no3-champion"
 ---
 
 <div class="view-box" view-image style="--cols:1">

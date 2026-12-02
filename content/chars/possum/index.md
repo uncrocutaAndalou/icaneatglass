@@ -5,7 +5,7 @@ slug: "possum-player"
 categories: "企卡"
 tags: []
 authors:
-    - "负鼠选手"
+    - "possum-player"
 ---
 
 <div class="view-box" view-image style="--cols:2">

@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "dr-oblivion"
 categories: "主线"
 authors:
-    - "忘却医生"
+    - "dr-oblivion"
 ---
 
 发现排版把我的分段吞掉了于是端上朴实的备忘录。

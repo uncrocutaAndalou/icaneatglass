@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "apple"
 categories: "主线"
 authors:
-    - "李苹"
+    - "apple"
 ---
 
 主线零刚写完发现主线一出来了

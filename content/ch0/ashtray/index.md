@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "ashtray"
 categories: "主线"
 authors:
-    - "烟灰缸"
+    - "ashtray"
 ---
 
 致敬一下原作吧。！你们为什么写这么快，写这点东西简直要了我的命！

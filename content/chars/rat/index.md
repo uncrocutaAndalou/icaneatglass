@@ -5,7 +5,7 @@ slug: "rat"
 categories: "企卡"
 tags: []
 authors:
-    - "野鼠"
+    - "rat"
 ---
 
 <div class="view-box" view-image style="--cols:2">

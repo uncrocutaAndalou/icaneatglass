@@ -4,7 +4,7 @@ date: 2026-11-27
 slug: "hunger-fighter"
 categories: "主线"
 authors:
-    - "饥饿斗士"
+    - "hunger-fighter"
 ---
 
 *散播成功学歪理* （有少量暴力描写）

@@ -4,7 +4,7 @@ date: 2026-11-26
 slug: "the-tengger"
 categories: "主线"
 authors:
-    - "少爷"
+    - "the-tengger"
 ---
 
 <div class="view-box" view-image style="--cols:2">

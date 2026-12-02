@@ -5,7 +5,7 @@ slug: "mx-kol"
 categories: "企卡"
 tags: []
 authors:
-    - "遗忘电台"
+    - "mx-kol"
 ---
 
 <div class="view-box" view-image style="--cols:2">
