@@ -12,5 +12,5 @@ authors:
  预警：种族歧视性词汇
 
 <div class="view-box" view-image style="--cols:2">
-	<img src="jp5.png" />
+	<img src="jp6.png" />
 </div>

@@ -19,10 +19,16 @@ authors:
 
 {{< /timelineItem >}}
 
-{{< timelineItem icon="hashnode" header="更新" badge="2026/12/3" md=true >}}
+{{< timelineItem icon="hashnode" header="更新" badge="2026/12/2" md=true >}}
 
 - 重构作者系统，修复特殊符号等导致的 404 问题，现在应该可以正常访问所有人的作者页面，如[失眠者](/authors/somnlos/)
 - 上传了上次更新至 12 月 2 日 15:00 期间群相册更新的内容，下次更新预计为 12 月 6 日
+
+{{< /timelineItem >}}
+
+{{< timelineItem icon="hashnode" header="更新" badge="2026/12/7" md=true >}}
+
+- 上传了上次更新至 12 月 6 日 20:00 期间群相册更新的内容，下次更新预计为 12 月 13 日
 
 {{< /timelineItem >}}
 

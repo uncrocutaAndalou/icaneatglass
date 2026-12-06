@@ -20,6 +20,8 @@
     pageRef = "chars"
     weight = 10
 
+
+
 [[main]]
     name = "主线"
     weight = 20
@@ -49,15 +51,44 @@
     weight = 40
 
 [[main]]
+    name = "Chapter 2.5"
+    parent = "主线"
+    pageRef = "ch2.5"
+    weight = 50
+
+[[main]]
+    name = "Chapter 3"
+    parent = "主线"
+    pageRef = "ch3"
+    weight = 60
+
+
+
+[[main]]
     name = "互动"
     pageRef = "interact"
     weight = 30
 
+
+
 [[main]]
-    name = "游戏"
-    pageRef = "game"
+    name = "其他"
     weight = 40
 
+[[main]]
+    name = "活动"
+    parent = "其他"
+    pageRef = "activity"
+    weight = 10
+
+[[main]]
+    name = "游戏"
+    parent = "其他"
+    pageRef = "game"
+    weight = 20
+
+
+    
 [[main]]
     name = "关于"
     weight = 50

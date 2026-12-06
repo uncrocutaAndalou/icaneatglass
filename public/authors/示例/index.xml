@@ -7,7 +7,47 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/authors/%E7%A4%BA%E4%BE%8B/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/authors/%E7%A4%BA%E4%BE%8B/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>互动 - 示例</title>
+      <link>http://localhost:1313/interact/example/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/example/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2 - 示例</title>
+      <link>http://localhost:1313/ch2/example/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2/example/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2.5 - 示例</title>
+      <link>http://localhost:1313/ch2.5/example/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2.5/example/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3.5 - 示例</title>
+      <link>http://localhost:1313/ch3.5/example/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3.5/example/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>主线 1 - 示例</title>
@@ -20,21 +60,21 @@
     </item>
     
     <item>
-      <title>主线 2 - 示例</title>
-      <link>http://localhost:1313/ch2/example/</link>
+      <title>主线 2.5 - 示例</title>
+      <link>http://localhost:1313/ch3/example/</link>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/ch2/example/</guid>
+      <guid>http://localhost:1313/ch3/example/</guid>
       <description></description>
       
     </item>
     
     <item>
-      <title>互动 - 示例</title>
-      <link>http://localhost:1313/interact/example/</link>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <title>主线 2.5 - 示例</title>
+      <link>http://localhost:1313/ch4/example/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/interact/example/</guid>
+      <guid>http://localhost:1313/ch4/example/</guid>
       <description></description>
       
     </item>

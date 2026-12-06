@@ -1,6 +1,6 @@
 ---
 title: "主线 2 - 示例"
-date: 2026-12-02
+date: 2026-12-06
 slug: "example"
 categories: "主线"
 authors:

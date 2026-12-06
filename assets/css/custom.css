@@ -1,4 +1,7 @@
-@import url("https://fontsapi.zeoseven.com/63/main/result.css");
+@font-face {
+	font-family: HouZunSongTi;
+	src: url("/fonts/HouZunSongTi.ttf");
+}
 
 html {
 	font-family: "HouZunSongTi";
