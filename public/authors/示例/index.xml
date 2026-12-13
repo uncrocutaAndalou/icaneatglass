@@ -40,6 +40,16 @@
     </item>
     
     <item>
+      <title>主线 3 - 示例</title>
+      <link>http://localhost:1313/ch3/example/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/example/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>主线 3.5 - 示例</title>
       <link>http://localhost:1313/ch3.5/example/</link>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
@@ -60,17 +70,7 @@
     </item>
     
     <item>
-      <title>主线 2.5 - 示例</title>
-      <link>http://localhost:1313/ch3/example/</link>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/ch3/example/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>主线 2.5 - 示例</title>
+      <title>主线 4 - 示例</title>
       <link>http://localhost:1313/ch4/example/</link>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       

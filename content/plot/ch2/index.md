@@ -5,7 +5,7 @@ slug: "chapter2"
 categories: "活动发布"
 tags: []
 showAuthor: false
-weight: 40
+weight: 20
 ---
 
 ## Chapter 2：我要杀了你

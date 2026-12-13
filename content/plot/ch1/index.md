@@ -5,7 +5,7 @@ slug: "chapter1"
 categories: "活动发布"
 tags: []
 showAuthor: false
-weight: 20
+weight: 10
 ---
 
 ## Chapter 1：██的故事

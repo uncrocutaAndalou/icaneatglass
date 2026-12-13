@@ -1,7 +1,7 @@
 ---
 title: "互动 - 失眠者"
 date: 2026-11-30
-slug: "somnlos"
+slug: "somnlos1"
 categories: "互动"
 authors:
     - "somnlos"

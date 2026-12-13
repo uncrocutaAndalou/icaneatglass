@@ -1,5 +1,5 @@
 ---
-title: "互动 - 大男孩 to 碎纸机女工"
+title: "互动 - 男性沙文主义者 to 碎纸机女工"
 date: 2026-12-02
 slug: "male-chauvinist2"
 categories: "互动"

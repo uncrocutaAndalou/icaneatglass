@@ -14,5 +14,5 @@ authors:
 滑铲完毕……也许有人看出我 neta 了严歌苓的心理医生在吗）
 
 <div class="view-box" view-image style="--cols:2">
-	<img src="ex.jpg" />
+	<img src="swd.jpg" />
 </div>

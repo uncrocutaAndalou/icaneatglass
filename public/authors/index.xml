@@ -7,7 +7,77 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/authors/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/authors/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>爱神小姐</title>
+      <link>http://localhost:1313/authors/miss-love/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/miss-love/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>巴克斯</title>
+      <link>http://localhost:1313/authors/bacchus/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/bacchus/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>薄雾小姐</title>
+      <link>http://localhost:1313/authors/miss-mist/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/miss-mist/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>乐手 L</title>
+      <link>http://localhost:1313/authors/singerl/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/singerl/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>失眠者</title>
+      <link>http://localhost:1313/authors/somnlos/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/somnlos/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>碎纸机女工</title>
+      <link>http://localhost:1313/authors/the-shredder/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/the-shredder/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>遗忘电台</title>
+      <link>http://localhost:1313/authors/mx-kol/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/mx-kol/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>“好孩子”</title>
@@ -30,41 +100,11 @@
     </item>
     
     <item>
-      <title>爱神小姐</title>
-      <link>http://localhost:1313/authors/miss-love/</link>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/miss-love/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>巴克斯</title>
-      <link>http://localhost:1313/authors/bacchus/</link>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/bacchus/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>摆渡人</title>
       <link>http://localhost:1313/authors/le-passeur/</link>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/le-passeur/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>薄雾小姐</title>
-      <link>http://localhost:1313/authors/miss-mist/</link>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/miss-mist/</guid>
       <description></description>
       
     </item>
@@ -130,16 +170,6 @@
     </item>
     
     <item>
-      <title>乐手 L</title>
-      <link>http://localhost:1313/authors/singerl/</link>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/singerl/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>马索克博士</title>
       <link>http://localhost:1313/authors/dr-masoch/</link>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
@@ -150,11 +180,11 @@
     </item>
     
     <item>
-      <title>失眠者</title>
-      <link>http://localhost:1313/authors/somnlos/</link>
+      <title>男性沙文主义者</title>
+      <link>http://localhost:1313/authors/male-chauvinist/</link>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/authors/somnlos/</guid>
+      <guid>http://localhost:1313/authors/male-chauvinist/</guid>
       <description></description>
       
     </item>
@@ -245,16 +275,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/millionaire-buddha-the-votary/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>大男孩</title>
-      <link>http://localhost:1313/authors/male-chauvinist/</link>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/male-chauvinist/</guid>
       <description></description>
       
     </item>
@@ -390,16 +410,6 @@
     </item>
     
     <item>
-      <title>遗忘电台</title>
-      <link>http://localhost:1313/authors/mx-kol/</link>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/mx-kol/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>猪饲料小姐</title>
       <link>http://localhost:1313/authors/miss-pigfeed/</link>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
@@ -495,16 +505,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/helmsman-in-desert/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>碎纸机女工</title>
-      <link>http://localhost:1313/authors/the-shredder/</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/the-shredder/</guid>
       <description></description>
       
     </item>

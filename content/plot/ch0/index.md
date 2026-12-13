@@ -5,7 +5,7 @@ slug: "chapter0"
 categories: "活动发布"
 tags: []
 showAuthor: false
-weight: 10
+weight: 5
 ---
 
 ## Chapter 0：一首关于██的诗

@@ -7,7 +7,47 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/categories/%E4%BA%92%E5%8A%A8/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/categories/%E4%BA%92%E5%8A%A8/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>互动 - GalGame 文学</title>
+      <link>http://localhost:1313/interact/bacchus4/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/bacchus4/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 当你向 TA 表白①</title>
+      <link>http://localhost:1313/interact/miss-love9/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/miss-love9/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 当你向 TA 表白②</title>
+      <link>http://localhost:1313/interact/miss-love10/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/miss-love10/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 失眠者 to 愤怒小熊</title>
+      <link>http://localhost:1313/interact/somnlos2/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/somnlos2/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>互动 - 爱神小姐 to 巴克斯</title>
@@ -170,21 +210,21 @@
     </item>
     
     <item>
-      <title>互动 - 大男孩 to 碎纸机女工</title>
-      <link>http://localhost:1313/interact/male-chauvinist2/</link>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/interact/male-chauvinist2/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>互动 - 乐手 L </title>
       <link>http://localhost:1313/interact/singerl3/</link>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/interact/singerl3/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 男性沙文主义者 to 碎纸机女工</title>
+      <link>http://localhost:1313/interact/male-chauvinist2/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/male-chauvinist2/</guid>
       <description></description>
       
     </item>
@@ -321,10 +361,10 @@
     
     <item>
       <title>互动 - 失眠者</title>
-      <link>http://localhost:1313/interact/somnlos/</link>
+      <link>http://localhost:1313/interact/somnlos1/</link>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/interact/somnlos/</guid>
+      <guid>http://localhost:1313/interact/somnlos1/</guid>
       <description></description>
       
     </item>
@@ -435,16 +475,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/interact/schwindel1/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>互动 - 大男孩 to 巴克斯</title>
-      <link>http://localhost:1313/interact/male-chauvinist1/</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/interact/male-chauvinist1/</guid>
       <description></description>
       
     </item>
@@ -595,6 +625,16 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/interact/dr-masoch2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 男性沙文主义者 to 巴克斯</title>
+      <link>http://localhost:1313/interact/male-chauvinist1/</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/male-chauvinist1/</guid>
       <description></description>
       
     </item>

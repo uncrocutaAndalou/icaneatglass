@@ -140,16 +140,6 @@
     </item>
     
     <item>
-      <title>主线 0 - 大男孩</title>
-      <link>http://localhost:1313/ch0/male-chauvinist/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/ch0/male-chauvinist/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>主线 0 - 独角兽小姐</title>
       <link>http://localhost:1313/ch0/miss-unicorn/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
@@ -285,6 +275,16 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/ch0/dr-masoch/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 0 - 男性沙文主义者</title>
+      <link>http://localhost:1313/ch0/male-chauvinist/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch0/male-chauvinist/</guid>
       <description></description>
       
     </item>

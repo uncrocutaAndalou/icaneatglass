@@ -1,5 +1,5 @@
 ---
-title: "主线 0 - 大男孩"
+title: "主线 0 - 男性沙文主义者"
 date: 2026-11-26
 slug: "male-chauvinist"
 categories: "主线"

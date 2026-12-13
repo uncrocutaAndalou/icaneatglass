@@ -39,6 +39,138 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/plot/activity1/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/activity/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/activity/trauma-rat-king/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch1.5/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch2/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch2.5/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch3/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/interact/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/interact/bacchus4/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/interact/miss-love9/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/interact/miss-love10/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/interact/somnlos2/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/plot/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch1.5/the-shredder/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch2/the-shredder/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch2/mx-kol/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch2.5/miss-love2/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch3/miss-love/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch3/miss-mist/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch3/singerl/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch3/somnlos/</loc>
+    <lastmod>2026-12-10T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/ch0/</loc>
     <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -51,37 +183,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/ch1.5/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/ch2/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/ch2.5/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/ch3.5/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/interact/</loc>
     <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -160,12 +262,6 @@
   </url>
   <url>
     <loc>http://localhost:1313/interact/vaginal-suffering-monk1/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/plot/</loc>
     <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -279,7 +375,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/ch2.5/miss-love/</loc>
+    <loc>http://localhost:1313/ch2.5/miss-love1/</loc>
     <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -309,6 +405,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/ch2.5/male-chauvinist/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/ch2.5/schwindel/</loc>
     <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -321,14 +423,14 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/ch3.5/example/</loc>
+    <loc>http://localhost:1313/ch3/example/</loc>
     <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/ch3/</loc>
-    <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/ch3.5/example/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -357,13 +459,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/interact/male-chauvinist2/</loc>
+    <loc>http://localhost:1313/interact/singerl3/</loc>
     <lastmod>2026-12-02T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/interact/singerl3/</loc>
+    <loc>http://localhost:1313/interact/male-chauvinist2/</loc>
     <lastmod>2026-12-02T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -567,12 +669,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/ch2/male-chauvinist1/</loc>
-    <lastmod>2026-12-02T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/ch2/suffer-dame1/</loc>
     <lastmod>2026-12-02T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -591,7 +687,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/ch3/example/</loc>
+    <loc>http://localhost:1313/ch2/male-chauvinist1/</loc>
     <lastmod>2026-12-02T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -669,7 +765,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/interact/somnlos/</loc>
+    <loc>http://localhost:1313/interact/somnlos1/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -795,12 +891,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/interact/male-chauvinist1/</loc>
-    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/interact/nihon-soldier3/</loc>
     <lastmod>2026-11-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -891,6 +981,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/interact/male-chauvinist1/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/interact/helmsman-in-desert1/</loc>
     <lastmod>2026-11-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -957,12 +1053,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/ch1/male-chauvinist/</loc>
-    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/ch1/raven/</loc>
     <lastmod>2026-11-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -988,6 +1078,12 @@
   </url>
   <url>
     <loc>http://localhost:1313/ch1/dr-masoch/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch1/male-chauvinist/</loc>
     <lastmod>2026-11-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1120,12 +1216,6 @@
   </url>
   <url>
     <loc>http://localhost:1313/chars/idiot/</loc>
-    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/chars/male-chauvinist/</loc>
     <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1276,6 +1366,12 @@
   </url>
   <url>
     <loc>http://localhost:1313/chars/dr-masoch/</loc>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/chars/male-chauvinist/</loc>
     <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1533,12 +1629,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/ch0/male-chauvinist/</loc>
-    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/ch0/miss-unicorn/</loc>
     <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -1618,6 +1708,12 @@
   </url>
   <url>
     <loc>http://localhost:1313/ch0/dr-masoch/</loc>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/ch0/male-chauvinist/</loc>
     <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1739,11 +1835,6 @@
   <url>
     <loc>http://localhost:1313/ch0/yesterday-morningstar/</loc>
     <lastmod>2026-11-26T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/activity/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

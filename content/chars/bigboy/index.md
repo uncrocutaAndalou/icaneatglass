@@ -1,5 +1,5 @@
 ---
-title: "企卡 - 大男孩"
+title: "企卡 - 男性沙文主义者"
 date: 2026-11-26
 slug: "male-chauvinist"
 categories: "企卡"

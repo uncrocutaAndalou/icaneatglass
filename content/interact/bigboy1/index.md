@@ -1,5 +1,5 @@
 ---
-title: "互动 - 大男孩 to 巴克斯"
+title: "互动 - 男性沙文主义者 to 巴克斯"
 date: 2026-11-27
 slug: "male-chauvinist1"
 categories: "互动"

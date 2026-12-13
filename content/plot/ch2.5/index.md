@@ -5,7 +5,7 @@ slug: "chapter2.5"
 categories: "活动发布"
 tags: []
 showAuthor: false
-weight: 50
+weight: 25
 ---
 
 ## Chapter 2.5：肉 

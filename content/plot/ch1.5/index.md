@@ -5,7 +5,7 @@ slug: "chapter1.5"
 categories: "活动发布"
 tags: []
 showAuthor: false
-weight: 30
+weight: 15
 ---
 
 ## Chapter 1.5：颁奖典礼

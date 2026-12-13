@@ -12,5 +12,7 @@ authors:
 预警：轻微的战场情结
 
 <div class="view-box" view-image style="--cols:2">
-	<img src="ex.png" />
+	<img src="jp1.jpg" />
+	<img src="jp2.jpg" />
+	<img src="jp3.jpg" />
 </div>

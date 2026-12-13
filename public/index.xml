@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>主线 0</title>
@@ -65,6 +65,156 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/plot/chapter3/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>活动 - 创伤大鼠王</title>
+      <link>http://localhost:1313/plot/activity1/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/plot/activity1/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>活动 - 创伤大鼠王</title>
+      <link>http://localhost:1313/activity/trauma-rat-king/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/trauma-rat-king/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 1 - 愤怒小熊</title>
+      <link>http://localhost:1313/ch1/angry-bear/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch1/angry-bear/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - GalGame 文学</title>
+      <link>http://localhost:1313/interact/bacchus4/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/bacchus4/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 当你向 TA 表白①</title>
+      <link>http://localhost:1313/interact/miss-love9/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/miss-love9/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 当你向 TA 表白②</title>
+      <link>http://localhost:1313/interact/miss-love10/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/miss-love10/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 失眠者 to 愤怒小熊</title>
+      <link>http://localhost:1313/interact/somnlos2/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/somnlos2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 1.5 - 碎纸机女工</title>
+      <link>http://localhost:1313/ch1.5/the-shredder/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch1.5/the-shredder/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2 - 碎纸机女工</title>
+      <link>http://localhost:1313/ch2/the-shredder/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2/the-shredder/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2 - 遗忘电台</title>
+      <link>http://localhost:1313/ch2/mx-kol/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2/mx-kol/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2.5 - 爱神小姐 to 东瀛兵人</title>
+      <link>http://localhost:1313/ch2.5/miss-love2/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2.5/miss-love2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3 - 爱神小姐</title>
+      <link>http://localhost:1313/ch3/miss-love/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/miss-love/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3 - 薄雾小姐</title>
+      <link>http://localhost:1313/ch3/miss-mist/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/miss-mist/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3 - 乐手 L</title>
+      <link>http://localhost:1313/ch3/singerl/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/singerl/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3 - 失眠者</title>
+      <link>http://localhost:1313/ch3/somnlos/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/somnlos/</guid>
       <description></description>
       
     </item>
@@ -381,10 +531,10 @@
     
     <item>
       <title>主线 2.5 - 爱神小姐</title>
-      <link>http://localhost:1313/ch2.5/miss-love/</link>
+      <link>http://localhost:1313/ch2.5/miss-love1/</link>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/ch2.5/miss-love/</guid>
+      <guid>http://localhost:1313/ch2.5/miss-love1/</guid>
       <description></description>
       
     </item>
@@ -400,7 +550,7 @@
     </item>
     
     <item>
-      <title>主线 2.5 - 东瀛兵人</title>
+      <title>主线 2.5 - 东瀛兵人 to 爱神小姐</title>
       <link>http://localhost:1313/ch2.5/nihon-soldier2/</link>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       
@@ -425,6 +575,16 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/ch2.5/singerl/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2.5 - 男性沙文主义者</title>
+      <link>http://localhost:1313/ch2.5/male-chauvinist/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2.5/male-chauvinist/</guid>
       <description></description>
       
     </item>
@@ -500,21 +660,21 @@
     </item>
     
     <item>
-      <title>互动 - 大男孩 to 碎纸机女工</title>
-      <link>http://localhost:1313/interact/male-chauvinist2/</link>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/interact/male-chauvinist2/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>互动 - 乐手 L </title>
       <link>http://localhost:1313/interact/singerl3/</link>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/interact/singerl3/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 男性沙文主义者 to 碎纸机女工</title>
+      <link>http://localhost:1313/interact/male-chauvinist2/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/male-chauvinist2/</guid>
       <description></description>
       
     </item>
@@ -850,16 +1010,6 @@
     </item>
     
     <item>
-      <title>主线 2 - 大男孩 to 巴克斯</title>
-      <link>http://localhost:1313/ch2/male-chauvinist1/</link>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/ch2/male-chauvinist1/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>主线 2 - 苦行女爵</title>
       <link>http://localhost:1313/ch2/suffer-dame1/</link>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
@@ -885,6 +1035,16 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/ch2/singerl2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2 - 男性沙文主义者 to 巴克斯</title>
+      <link>http://localhost:1313/ch2/male-chauvinist1/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2/male-chauvinist1/</guid>
       <description></description>
       
     </item>
@@ -1011,10 +1171,10 @@
     
     <item>
       <title>互动 - 失眠者</title>
-      <link>http://localhost:1313/interact/somnlos/</link>
+      <link>http://localhost:1313/interact/somnlos1/</link>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/interact/somnlos/</guid>
+      <guid>http://localhost:1313/interact/somnlos1/</guid>
       <description></description>
       
     </item>
@@ -1210,16 +1370,6 @@
     </item>
     
     <item>
-      <title>互动 - 大男孩 to 巴克斯</title>
-      <link>http://localhost:1313/interact/male-chauvinist1/</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/interact/male-chauvinist1/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>互动 - 东瀛兵人 to 负鼠选手</title>
       <link>http://localhost:1313/interact/nihon-soldier3/</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
@@ -1370,6 +1520,16 @@
     </item>
     
     <item>
+      <title>互动 - 男性沙文主义者 to 巴克斯</title>
+      <link>http://localhost:1313/interact/male-chauvinist1/</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/male-chauvinist1/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>互动 - 沙漠舵手</title>
       <link>http://localhost:1313/interact/helmsman-in-desert1/</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
@@ -1480,16 +1640,6 @@
     </item>
     
     <item>
-      <title>主线 1 - 大男孩</title>
-      <link>http://localhost:1313/ch1/male-chauvinist/</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/ch1/male-chauvinist/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>主线 1 - 渡鸦</title>
       <link>http://localhost:1313/ch1/raven/</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
@@ -1535,6 +1685,16 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/ch1/dr-masoch/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 1 - 男性沙文主义者</title>
+      <link>http://localhost:1313/ch1/male-chauvinist/</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch1/male-chauvinist/</guid>
       <description></description>
       
     </item>
@@ -1745,16 +1905,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/chars/idiot/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>企卡 - 大男孩</title>
-      <link>http://localhost:1313/chars/male-chauvinist/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/chars/male-chauvinist/</guid>
       <description></description>
       
     </item>
@@ -2005,6 +2155,16 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/chars/dr-masoch/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>企卡 - 男性沙文主义者</title>
+      <link>http://localhost:1313/chars/male-chauvinist/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/chars/male-chauvinist/</guid>
       <description></description>
       
     </item>
@@ -2430,16 +2590,6 @@
     </item>
     
     <item>
-      <title>主线 0 - 大男孩</title>
-      <link>http://localhost:1313/ch0/male-chauvinist/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/ch0/male-chauvinist/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>主线 0 - 独角兽小姐</title>
       <link>http://localhost:1313/ch0/miss-unicorn/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
@@ -2575,6 +2725,16 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/ch0/dr-masoch/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 0 - 男性沙文主义者</title>
+      <link>http://localhost:1313/ch0/male-chauvinist/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch0/male-chauvinist/</guid>
       <description></description>
       
     </item>
