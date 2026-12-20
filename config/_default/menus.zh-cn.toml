@@ -62,6 +62,18 @@
     pageRef = "ch3"
     weight = 60
 
+[[main]]
+    name = "Chapter 3.5"
+    parent = "主线"
+    pageRef = "ch3.5"
+    weight = 70
+
+[[main]]
+    name = "Chapter 4"
+    parent = "主线"
+    pageRef = "ch4"
+    weight = 80
+
 
 
 [[main]]

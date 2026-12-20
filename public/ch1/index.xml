@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/ch1/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/ch1/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>主线 1 - 小姑娘</title>
+      <link>http://localhost:1313/ch1/little-lass/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch1/little-lass/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>主线 1 - 愤怒小熊</title>
@@ -15,6 +25,16 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/ch1/angry-bear/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 1 - 烈阳＆宝剑王牌</title>
+      <link>http://localhost:1313/ch1/sun-sword/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch1/sun-sword/</guid>
       <description></description>
       
     </item>

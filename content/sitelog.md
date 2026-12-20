@@ -38,4 +38,10 @@ authors:
 
 {{< /timelineItem >}}
 
+{{< timelineItem icon="hashnode" header="更新" badge="2026/12/20" md=true >}}
+
+- 上传了上次更新至 12 月 20 日 15:00 期间群相册更新的内容，下次更新预计为 12 月 26 日
+
+{{< /timelineItem >}}
+
 {{< /timeline >}}
