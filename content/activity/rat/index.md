@@ -1,5 +1,5 @@
 ---
-title: "活动 - 创伤大鼠王"
+title: "创伤大鼠王"
 date: 2026-12-13
 slug: "trauma-rat-king"
 categories: "活动"

@@ -10,8 +10,9 @@ authors:
 和@爱神小姐 的互动🐻💕🥺应该没什么需要预警的，只是一个与爱神的爱情小故事（？）
 
 <div class="view-box" view-image style="--cols:2">
-	<img src="bear1.jpg" />
-	<img src="bear2.jpg" />
-	<img src="bear3.jpg" />
-	<img src="bear4.jpg" />
+	<img src="1.jpg" />
+	<img src="2.jpg" />
+	<img src="3.jpg" />
+	<img src="4.jpg" />
+	<img src="5.jpg" />
 </div>

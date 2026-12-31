@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/plot/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/plot/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>主线 0</title>
@@ -92,9 +92,19 @@
     <item>
       <title>主线 4</title>
       <link>http://localhost:1313/plot/chapter4/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/plot/chapter4/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>活动 - 新年祈愿</title>
+      <link>http://localhost:1313/plot/activity2/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/plot/activity2/</guid>
       <description></description>
       
     </item>

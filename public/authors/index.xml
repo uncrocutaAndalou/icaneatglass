@@ -7,12 +7,12 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/authors/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/authors/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>“好孩子”</title>
       <link>http://localhost:1313/authors/good-boy/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/good-boy/</guid>
       <description></description>
@@ -22,7 +22,7 @@
     <item>
       <title>M＆M</title>
       <link>http://localhost:1313/authors/mark-mckenna/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/mark-mckenna/</guid>
       <description></description>
@@ -30,9 +30,19 @@
     </item>
     
     <item>
+      <title>Santa</title>
+      <link>http://localhost:1313/authors/santa/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/santa/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>爱神小姐</title>
       <link>http://localhost:1313/authors/miss-love/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/miss-love/</guid>
       <description></description>
@@ -42,7 +52,7 @@
     <item>
       <title>巴克斯</title>
       <link>http://localhost:1313/authors/bacchus/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/bacchus/</guid>
       <description></description>
@@ -52,7 +62,7 @@
     <item>
       <title>摆渡人</title>
       <link>http://localhost:1313/authors/le-passeur/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/le-passeur/</guid>
       <description></description>
@@ -60,9 +70,19 @@
     </item>
     
     <item>
+      <title>蠢货</title>
+      <link>http://localhost:1313/authors/idiot/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/idiot/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>东瀛兵人</title>
       <link>http://localhost:1313/authors/nihon-soldier/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/nihon-soldier/</guid>
       <description></description>
@@ -70,9 +90,19 @@
     </item>
     
     <item>
+      <title>渡鸦</title>
+      <link>http://localhost:1313/authors/raven/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/raven/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>愤怒小熊</title>
       <link>http://localhost:1313/authors/angry-bear/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/angry-bear/</guid>
       <description></description>
@@ -82,7 +112,7 @@
     <item>
       <title>负鼠选手</title>
       <link>http://localhost:1313/authors/possum-player/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/possum-player/</guid>
       <description></description>
@@ -92,7 +122,7 @@
     <item>
       <title>苦行女爵</title>
       <link>http://localhost:1313/authors/suffer-dame/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/suffer-dame/</guid>
       <description></description>
@@ -100,11 +130,41 @@
     </item>
     
     <item>
+      <title>乐手 L</title>
+      <link>http://localhost:1313/authors/singerl/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/singerl/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>男性沙文主义者</title>
       <link>http://localhost:1313/authors/male-chauvinist/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/male-chauvinist/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>忘却医生</title>
+      <link>http://localhost:1313/authors/dr-oblivion/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/dr-oblivion/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>幸福代理</title>
+      <link>http://localhost:1313/authors/pornographer/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/authors/pornographer/</guid>
       <description></description>
       
     </item>
@@ -160,16 +220,6 @@
     </item>
     
     <item>
-      <title>乐手 L</title>
-      <link>http://localhost:1313/authors/singerl/</link>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/singerl/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>失眠者</title>
       <link>http://localhost:1313/authors/somnlos/</link>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
@@ -195,16 +245,6 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/sister-d/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>蠢货</title>
-      <link>http://localhost:1313/authors/idiot/</link>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/idiot/</guid>
       <description></description>
       
     </item>
@@ -380,31 +420,11 @@
     </item>
     
     <item>
-      <title>忘却医生</title>
-      <link>http://localhost:1313/authors/dr-oblivion/</link>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/dr-oblivion/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>下颌小姐</title>
       <link>http://localhost:1313/authors/miss-mandible/</link>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/miss-mandible/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>幸福代理</title>
-      <link>http://localhost:1313/authors/pornographer/</link>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/pornographer/</guid>
       <description></description>
       
     </item>
@@ -485,16 +505,6 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/authors/tragedys-groom/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>渡鸦</title>
-      <link>http://localhost:1313/authors/raven/</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/authors/raven/</guid>
       <description></description>
       
     </item>

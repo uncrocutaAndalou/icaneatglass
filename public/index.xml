@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>主线 0</title>
@@ -80,6 +80,366 @@
     </item>
     
     <item>
+      <title>主线 3.5</title>
+      <link>http://localhost:1313/plot/chapter3.5/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/plot/chapter3.5/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 4</title>
+      <link>http://localhost:1313/plot/chapter4/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/plot/chapter4/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>活动 - 新年祈愿</title>
+      <link>http://localhost:1313/plot/activity2/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/plot/activity2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 巴克斯 to 爱神小姐</title>
+      <link>http://localhost:1313/interact/bacchus8/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/bacchus8/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 巴克斯 to 蠢货</title>
+      <link>http://localhost:1313/interact/bacchus9/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/bacchus9/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 巴克斯的清单</title>
+      <link>http://localhost:1313/interact/bacchus10/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/bacchus10/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 苦行女爵 to 负鼠选手</title>
+      <link>http://localhost:1313/interact/suffer-dame6/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/suffer-dame6/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 男性沙文主义者 to 碎纸机女工</title>
+      <link>http://localhost:1313/interact/male-chauvinist3/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/male-chauvinist3/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To</title>
+      <link>http://localhost:1313/activity/santa/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 爱神小姐</title>
+      <link>http://localhost:1313/activity/santa-miss-love/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-miss-love/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 巴克斯</title>
+      <link>http://localhost:1313/activity/santa-bacchus/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-bacchus/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 惨剧新郎</title>
+      <link>http://localhost:1313/activity/santa-tragedys-groom/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-tragedys-groom/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 蠢货</title>
+      <link>http://localhost:1313/activity/santa-idiot/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-idiot/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 东瀛兵人</title>
+      <link>http://localhost:1313/activity/santa-nihon-soldier/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-nihon-soldier/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 渡鸦</title>
+      <link>http://localhost:1313/activity/santa-raven/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-raven/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 愤怒小熊</title>
+      <link>http://localhost:1313/activity/santa-angry-bear/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-angry-bear/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 负鼠选手</title>
+      <link>http://localhost:1313/activity/santa-possum-player/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-possum-player/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 鸠先生</title>
+      <link>http://localhost:1313/activity/santa-turtle-dove/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-turtle-dove/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 乐手 L</title>
+      <link>http://localhost:1313/activity/santa-singerl/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-singerl/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 乔安妮</title>
+      <link>http://localhost:1313/activity/santa-joeanne/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-joeanne/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 肉兔</title>
+      <link>http://localhost:1313/activity/santa-rabbit/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-rabbit/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 沙漠舵手</title>
+      <link>http://localhost:1313/activity/santa-helmsman-in-desert/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-helmsman-in-desert/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 失眠者</title>
+      <link>http://localhost:1313/activity/santa-somnlos/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-somnlos/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 忘却医生</title>
+      <link>http://localhost:1313/activity/santa-dr-oblivion/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-dr-oblivion/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞老人 - To 小姑娘</title>
+      <link>http://localhost:1313/activity/santa-little-lass/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/santa-little-lass/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞双盲诗 - 爱神小姐 &amp; 愤怒小熊</title>
+      <link>http://localhost:1313/activity/xmas-poem3/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/xmas-poem3/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞双盲诗 - 巴克斯 &amp; M＆M</title>
+      <link>http://localhost:1313/activity/xmas-poem1/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/xmas-poem1/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞双盲诗 - 巴克斯 &amp; 忘却医生</title>
+      <link>http://localhost:1313/activity/xmas-poem4/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/xmas-poem4/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>圣诞双盲诗 - 巴克斯 &amp; 幸福代理</title>
+      <link>http://localhost:1313/activity/xmas-poem2/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/activity/xmas-poem2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2 - 渡鸦</title>
+      <link>http://localhost:1313/ch2/raven/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2/raven/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2 - 愤怒小熊 to 小姑娘</title>
+      <link>http://localhost:1313/ch2/angry-bear/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2/angry-bear/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 2.5 - M＆M</title>
+      <link>http://localhost:1313/ch2.5/mark-mckenna/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch2.5/mark-mckenna/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3 - M＆M</title>
+      <link>http://localhost:1313/ch3/mark-mckenna/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/mark-mckenna/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3 - 蠢货</title>
+      <link>http://localhost:1313/ch3/idiot/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/idiot/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3 - 好孩子</title>
+      <link>http://localhost:1313/ch3/good-boy/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/good-boy/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>主线 3 - 忘却医生</title>
+      <link>http://localhost:1313/ch3/dr-oblivion/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/ch3/dr-oblivion/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>互动 - 爱神小姐 to 愤怒小熊</title>
       <link>http://localhost:1313/interact/miss-love12/</link>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
@@ -90,11 +450,31 @@
     </item>
     
     <item>
-      <title>互动 - 巴克斯 to 一位作家</title>
+      <title>互动 - 巴克斯 to 爱神小姐</title>
+      <link>http://localhost:1313/interact/bacchus6/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/bacchus6/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 巴克斯 to 一位作家 1</title>
       <link>http://localhost:1313/interact/bacchus5/</link>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/interact/bacchus5/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 巴克斯 to 一位作家 2</title>
+      <link>http://localhost:1313/interact/bacchus7/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/bacchus7/</guid>
       <description></description>
       
     </item>
@@ -105,6 +485,16 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/interact/angry-bear2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>互动 - 愤怒小熊 to 东瀛兵人</title>
+      <link>http://localhost:1313/interact/angry-bear3/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/interact/angry-bear3/</guid>
       <description></description>
       
     </item>
@@ -280,7 +670,7 @@
     </item>
     
     <item>
-      <title>活动 - 创伤大鼠王</title>
+      <title>创伤大鼠王</title>
       <link>http://localhost:1313/activity/trauma-rat-king/</link>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       

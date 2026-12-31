@@ -7,34 +7,14 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 I can eat glass, it does not hurt me.</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/authors/%E6%91%86%E6%B8%A1%E4%BA%BA/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/authors/%E6%91%86%E6%B8%A1%E4%BA%BA/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>互动 - 摆渡人 to 好孩子</title>
-      <link>http://localhost:1313/interact/le-passeur1/</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <title>圣诞老人 - To 忘却医生</title>
+      <link>http://localhost:1313/activity/santa-dr-oblivion/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/interact/le-passeur1/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>企卡 - 摆渡人</title>
-      <link>http://localhost:1313/chars/le-passeur/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/chars/le-passeur/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>主线 0 - 摆渡人</title>
-      <link>http://localhost:1313/ch0/le-passeur/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/ch0/le-passeur/</guid>
+      <guid>http://localhost:1313/activity/santa-dr-oblivion/</guid>
       <description></description>
       
     </item>
